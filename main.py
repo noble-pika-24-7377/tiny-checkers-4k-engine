@@ -70,7 +70,7 @@ def od(mv,s,p,tm):
  mv.sort(key=sc,reverse=True)
 def se(B,s,d,a,b,p):
  NN[0]+=1
- if NN[0]>=30000:raise Ab
+ if NN[0]>=20000:raise Ab
  ky=(*B,s);e=TT.get(ky);tm=e[3]if e else None
  if e and e[0]>=d:
    if e[2]==0:return e[1]
