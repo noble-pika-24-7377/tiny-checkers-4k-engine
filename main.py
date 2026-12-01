@@ -97,14 +97,14 @@ def se(B,s,d,a,b,p):
  TT[ky]=(d,bs,fl,bm);return bs
 def ms(pa):return ''.join(chr(97+q%8)+str(q//8+1)for q in pa)
 def ch(B,s,lg):
- mv=ge(B,s);ss=[ms(m[0])for m in mv]
- if len(mv)==1:return ss[0]
- TT.clear();NN[0]=0;bs=mv[0][0]
+ mv=ge(B,s)
+ if len(mv)==1:return ms(mv[0][0])
+ TT.clear();NN[0]=0;bs=mv[0][0];O=B[:]
  for d in range(1,12):
   try:
    se(B,s,d,-M*2,M*2,0);e=TT.get((*B,s))
    if e and e[0]==d:bs=e[3]
-  except Ab:break
+  except Ab:B[:]=O;break
  return ms(bs)
 def pa(po):
  z=po.split();B=[0,0,0,0]
